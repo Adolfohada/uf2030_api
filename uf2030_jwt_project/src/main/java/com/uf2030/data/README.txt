@@ -1,0 +1,1 @@
+To create initial users, call POST /api/usuarios with JSON. Passwords will be stored hashed.
